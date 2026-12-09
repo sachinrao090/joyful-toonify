@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Large ML artifacts and personal test images
+weights/
+datasets/
+runs/
+outputs/
+samples/
+
+# Next.js auto-generated agent file
+frontend/AGENTS.md
+
+# Editor and OS files
+.vscode/
+.DS_Store
